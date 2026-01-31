@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Resume Generator</title>
+
+  <!-- html2pdf CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.9.2/html2pdf.bundle.min.js"></script>
+
+  <style>
+    body {
+      font-family: Arial;
+      padding: 20px;
+    }
+    input, textarea {
+      width: 100%;
+      margin: 5px 0;
+      padding: 8px;
+    }
+    button {
+      margin: 10px 5px 10px 0;
+      padding: 10px;
+    }
+    #resume {
+      margin-top: 20px;
+      padding: 20px;
+      border: 1px solid #000;
+    }
+  </style>
+</head>
+
+<body>
+
+<h2>Resume Generator</h2>
+
+<input id="name" placeholder="Full Name">
+<input id="email" placeholder="Email">
+<input id="phone" placeholder="Phone Number">
+
+<textarea id="education" placeholder="Education"></textarea>
+<textarea id="skills" placeholder="Skills"></textarea>
+<textarea id="experience" placeholder="Experience"></textarea>
+<textarea id="languages" placeholder="Languages Known"></textarea>
+
+<button onclick="generate()">Generate Resume</button>
+<button onclick="downloadPDF()">Download PDF</button>
+
+<div id="resume"></div>
+
+<script src="resume.js"></script>
+
+</body>
+</html>
